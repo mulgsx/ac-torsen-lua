@@ -61,6 +61,7 @@ CSP の Lua Debug アプリで、`torsen.` の 4 項目が出ているところ(
 トルセンを入れた BRZ で走行中
 
 <img width="1918" height="1079" alt="IMG_20261220_105117" src="https://github.com/user-attachments/assets/7c24c8cd-a75c-46d1-b5c3-02dd17540579" />
+
 ## 注意 / Notes
 
 - 自分の車(`car.index == 0`)だけで動きます。AI や他のプレイヤーの同じ車では動きません

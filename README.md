@@ -9,8 +9,8 @@ A CSP (Custom Shaders Patch) physics script in Lua that emulates a Torsen (torqu
 
 | ファイル | 役割 |
 |---|---|
-| `data/script.lua` | 入口。プレイヤーの車(index 0)だけで、毎フレーム `script.torsenDifferential()` を呼ぶ |
-| `data/torsen_differential.lua` | トルセンの計算本体。リアのロック量を `ac.setDifferentialPreload()` で CSP に渡す |
+| `script.lua` | 入口。プレイヤーの車(index 0)だけで、毎フレーム `script.torsenDifferential()` を呼ぶ |
+| `torsen_differential.lua` | トルセンの計算本体。リアのロック量を `ac.setDifferentialPreload()` で CSP に渡す |
 
 ## 考え方 / How it works
 

@@ -21,7 +21,7 @@ A CSP (Custom Shaders Patch) physics script in Lua that emulates a Torsen (torqu
 
 ## 使い方 / Setup
 
-1. `data/script.lua` と `data/torsen_differential.lua` を、車MODの `data` フォルダに入れる
+1. `script.lua` と `torsen_differential.lua` を、車MODの `data` フォルダに入れる
 2. `data/car.ini` の `[HEADER]` を拡張物理にする(これが無いと `script.lua` は読まれない)
 
    ```ini
